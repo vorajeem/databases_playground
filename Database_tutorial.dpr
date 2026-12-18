@@ -2,7 +2,7 @@ program Database_tutorial;
 
 uses
   Vcl.Forms,
-  databaseTutorial in 'databaseTutorial.pas' {Form1},
+  databaseTutorial in 'databaseTutorial.pas' {frmMain},
   dmDatabase_u in 'dmDatabase_u.pas' {dmDatabase: TDataModule};
 
 {$R *.res}
@@ -10,7 +10,7 @@ uses
 begin
   Application.Initialize;
   Application.MainFormOnTaskbar := True;
-  Application.CreateForm(TForm1, Form1);
+  Application.CreateForm(TfrmMain, frmMain);
   Application.CreateForm(TdmDatabase, dmDatabase);
   Application.Run;
 end.
